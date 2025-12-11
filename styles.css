@@ -114,6 +114,75 @@ input[type="checkbox"]:checked + .checkbox-card {
     vertical-align: middle;
 }
 
+.user-pic {
+    height: 256px;
+    width: 256px;
+}
+
+.file-list {
+    gap: 0.6em;
+}
+
+.file-received {
+    height: 120px;
+    width: 90px;
+    border: 2px var(--blue-dark) solid;
+    border-radius: 0.5em;
+    position: relative;       /* necessário para o botão ficar posicionado dentro */
+    overflow: hidden;         /* garante que nada vaze */
+}
+
+.file-received p {
+    width: 100%;
+    margin: 0;
+    padding: 0.3em;
+    word-wrap: break-word;     /* força quebra quando necessário */
+    overflow-wrap: break-word; /* fallback moderno */
+    white-space: normal;       /* garante que o texto pode quebrar */
+    text-align: center;
+}
+
+.file-received {
+    height: 120px;
+    width: 90px;
+    border: 2px var(--blue-dark) solid;
+    border-radius: 0.5em;
+    position: relative;
+    overflow: hidden;
+}
+
+/* botão oculto por padrão */
+.file-received .download-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 40px;       /* 👈 largura igual */
+    height: 40px;      /* 👈 altura igual */
+    display: flex;     /* centra o ícone */
+    align-items: center;
+    justify-content: center;
+    
+    font-size: 1.8rem;
+    color: var(--blue-dark);
+    text-decoration: none;
+
+    opacity: 0;
+    transition: opacity 0.2s ease-in-out;
+
+    /* 🔵 torna o fundo redondo */
+    color: var(--cream-light);
+    background-color: var(--blue-dark);
+    padding: 0.3em 0.4em;
+    border-radius: 50%; /* ⭐ deixa o fundo totalmente circular */
+}
+
+/* aparece no hover */
+.file-received:hover .download-btn {
+    opacity: 1;
+}
+
 /* BOTÃO */
 .btn-primary {
     background-color:  var(--yellow-bright);;
