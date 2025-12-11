@@ -4,176 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>TrocoTrampo - Começar a Troca</title>
-
-    
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <style>
-      body {
-        font-family: 'Inter', sans-serif;
-        background-color: #fff;
-        color: #000;
-      }
-
-      
-      .navbar {
-        background-color: #000;
-        padding: 15px 40px;
-        border-radius: 0 0 20px 20px;
-        box-shadow: 0 3px 12px rgba(0,0,0,0.25);
-        max-width: 1100px;
-        margin: 25px auto 0 auto;
-      }
-
-      .navbar-brand {
-        color: #fff;
-        font-weight: 700;
-        font-size: 1.6rem;
-        text-transform: lowercase;
-        display: flex;
-        align-items: center;
-        gap: 10px;
-      }
-
-      .navbar-brand img {
-        height: 55px;
-        width: 55px;
-        border-radius: 50%;
-        border: 2px solid #ffe711;
-        background-color: #111;
-        object-fit: cover;
-      }
-
-      .nav-link {
-        color: #fff !important;
-        font-weight: 600;
-        font-size: 0.95rem;
-        transition: all 0.3s ease;
-      }
-
-      .nav-link:hover {
-        color: #ffe711 !important;
-        transform: scale(1.05);
-      }
-
-      
-      .hero-section {
-        background-color: #ffe711;
-        color: #000;
-        text-align: center;
-        padding: 70px 30px;
-        font-size: 2rem;
-        font-weight: bold;
-        border-radius: 25px;
-        width: 85%;
-        max-width: 900px;
-        margin: 50px auto 0 auto;
-        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-      }
-
-      
-      .form-section {
-        padding: 4rem 1rem;
-        text-align: center;
-      }
-
-      .form-section legend {
-        font-size: 2rem;
-        font-weight: 700;
-        margin-bottom: 2rem;
-      }
-
-     
-      .checkbox-card {
-        display: block;
-        padding: 0.75rem 1rem; 
-        margin-bottom: 0.5rem;
-        border: 2px solid #ccc;
-        border-radius: 12px;
-        text-align: left;
-        cursor: pointer;
-        transition: all 0.2s ease;
-        background-color: #fff;
-        font-size: 0.95rem;
-      }
-
-      .checkbox-card:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      }
-
-      input[type="checkbox"] {
-        display: none;
-      }
-
-      input[type="checkbox"]:checked + .checkbox-card {
-        background-color: #000;
-        color: #ffeb00;
-        border-color: #000;
-        font-weight: 700;
-      }
-
-      .checkbox-card span {
-        display: inline-block;
-        vertical-align: middle;
-      }
-
-      /* BOTÃO */
-      .btn-primary {
-        background-color: #ffe711;
-        border: none;
-        color: #000;
-        font-weight: 700;
-        padding: 0.75rem 1.5rem;
-        border-radius: 5px;
-        transition: all 0.2s ease;
-      }
-
-      .btn-primary:hover {
-        background-color: #f7d600;
-        transform: scale(1.05);
-      }
-
-      
-      footer {
-        background-color: #111;
-        color: #fff;
-        padding: 2rem 0;
-      }
-
-      footer a {
-        color: #ffeb00;
-        text-decoration: none;
-      }
-
-      footer a:hover {
-        text-decoration: underline;
-      }
-
-      .footer-container {
-        display: flex;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        max-width: 1000px;
-        margin: 0 auto;
-        gap: 1rem;
-      }
-
-      .footer-item {
-        flex: 1 1 200px;
-      }
-
-      .footer-item p {
-        margin: 0.25rem 0;
-      }
-    </style>
+    <link rel="stylesheet" href="styles.css">
   </head>
-
   <body>
-    
     <nav class="navbar navbar-expand-lg">
       <a class="navbar-brand" href="index.html">
-        <img src="Banco de imagens/logo2.png" alt="Logo TrocoTrampo">
+        <img src="Banco de imagens/logo-light.svg" alt="Logo TrocoTrampo">
         trocotrampo
       </a>
       <div class="ms-auto">
@@ -183,20 +20,13 @@
         <a class="nav-link d-inline px-2" href="login.html">LOGIN</a>
       </div>
     </nav>
-
-    
-    <section class="hero-section">
-      Troco serviço<br>por serviço
-    </section>
-
-    
     <section class="form-section container my-5">
       <form>
-        <legend>Escolha e Oferta de Serviços</legend>
+        <legend>Passo 1<br>A sua Parte</legend>
         <div class="row justify-content-center">
           
           <div class="col-md-6 mb-4">
-            <h5 class="mb-3 fw-bold text-center">Serviços que oferto:</h5>
+            <h5 class="mb-3 fw-bold text-center">Escolha abaixo um tipo de serviço para você realizar:</h5>
             <div>
               <input type="checkbox" id="oferto1">
               <label class="checkbox-card" for="oferto1">🎨 <span>Design gráfico — criação de logos, posts, banners, apresentações etc.</span></label>
@@ -226,41 +56,8 @@
               <label class="checkbox-card" for="oferto9">🤖 <span>Automação e suporte técnico — bots, APIs, automação de tarefas.</span></label>
             </div>
           </div>
-
-          
-          <div class="col-md-6 mb-4">
-            <h5 class="mb-3 fw-bold text-center">Serviços que estou procurando:</h5>
-            <div>
-              <input type="checkbox" id="procuro1">
-              <label class="checkbox-card" for="procuro1">🎨 <span>Design gráfico — criação de logos, posts, banners, apresentações etc.</span></label>
-
-              <input type="checkbox" id="procuro2">
-              <label class="checkbox-card" for="procuro2">🎬 <span>Edição de vídeo — cortes, color grading, legendagem, montagem de vídeos.</span></label>
-
-              <input type="checkbox" id="procuro3">
-              <label class="checkbox-card" for="procuro3">🌍 <span>Tradução e revisão de textos — tradução, revisão ortográfica e adaptação.</span></label>
-
-              <input type="checkbox" id="procuro4">
-              <label class="checkbox-card" for="procuro4">✍️ <span>Redação e copywriting — textos para blogs, sites, anúncios, roteiros.</span></label>
-
-              <input type="checkbox" id="procuro5">
-              <label class="checkbox-card" for="procuro5">💻 <span>Desenvolvimento web — sites, landing pages, lojas virtuais.</span></label>
-
-              <input type="checkbox" id="procuro6">
-              <label class="checkbox-card" for="procuro6">📱 <span>Gestão de redes sociais — planejamento, agendamento e análise de métricas.</span></label>
-
-              <input type="checkbox" id="procuro7">
-              <label class="checkbox-card" for="procuro7">🎧 <span>Produção e edição de áudio/podcasts — mixagem, vinhetas, limpeza de ruído.</span></label>
-
-              <input type="checkbox" id="procuro8">
-              <label class="checkbox-card" for="procuro8">📈 <span>Análise de dados e planilhas — dashboards, automações em Excel/Sheets.</span></label>
-
-              <input type="checkbox" id="procuro9">
-              <label class="checkbox-card" for="procuro9">🤖 <span>Automação e suporte técnico — bots, APIs, automação de tarefas.</span></label>
-            </div>
-          </div>
         </div>
-        <button type="submit" class="btn btn-primary mt-3">Começar a trocar</button>
+        <button type="submit" class="btn btn-primary mt-3">Próximo</button>
       </form>
     </section>
 
